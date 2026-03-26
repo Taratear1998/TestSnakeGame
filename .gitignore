@@ -76,6 +76,15 @@ mono_crash.*
 # Crashlytics generated file
 crashlytics-build.properties
 
+TestProject/Library/
+TestProject/Temp/
+TestProject/.idea/
+TestProject/Build/
+TestProject/SwitchIL2CPPCache/
+TestProject/SwitchIL2CPPStats/
+TestProject/Logs/
+TestProject/obj/Debug/
+
 # TestRunner generated files
 InitTestScene*.unity*
 
